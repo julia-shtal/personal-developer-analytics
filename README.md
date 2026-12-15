@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/readme/banner-dark.svg">
+    <img src="assets/readme/banner-light.svg" alt="Personal Developer Analytics" width="760">
+  </picture>
+</p>
+
 # Personal Developer Analytics
 
 <!-- CI / build -->
